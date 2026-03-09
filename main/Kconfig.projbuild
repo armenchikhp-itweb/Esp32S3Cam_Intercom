@@ -1,0 +1,21 @@
+menu "Настройки проекта"
+
+    config WIFI_SSID
+        string "Имя Wi-Fi (SSID)"
+        default "My_Home_WiFi"
+
+    config WIFI_PASSWORD
+        string "Пароль Wi-Fi"
+        default "password123"
+
+    config GEMINI_API_KEY
+        string "Gemini API Key"
+        default "your_api_key_here"
+
+    config USE_CAMERA_STREAM
+        bool "Включить видео-стрим"
+        default y
+        help
+            Если выключить, камера не будет инициализироваться, экономя PSRAM.
+
+endmenu
